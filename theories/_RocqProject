@@ -1,0 +1,30 @@
+-R . PatTypechecker
+
+# Libraries
+Dblib/DblibTactics.v
+Dblib/DeBruijn.v
+Dblib/Environments.v
+
+# Core
+Core/Message.v
+Core/Util.v
+Core/ClosedMailboxPatterns.v
+
+# Algorithmic system (in progress)
+Algorithmic/Pattern.v
+Algorithmic/OpenMailboxPatterns.v
+Algorithmic/Constraint.v
+Algorithmic/Environment.v
+Algorithmic/Syntax.v
+Algorithmic/Types.v
+Algorithmic/TypingRules.v
+Algorithmic/MailboxCalculus.v
+
+# Declarative syntax, typing and runtime
+Declarative/Environment.v
+Declarative/Syntax.v
+Declarative/Types.v
+Declarative/TypingRules.v
+Declarative/Substitution.v
+Declarative/Runtime.v
+Declarative/MailboxCalculus.v
